@@ -1,0 +1,337 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lift Jesus Ministries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="container topbar">
+      <a class="logo" href="#home" aria-label="Lift Jesus Ministries Home">
+        <span class="logo-mark"><img src="assets/images/logo/logo_circle.png" alt="Lift Jesus Ministries logo" /></span>
+        <span>
+          Lift Jesus Ministries
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropbtn">Branches</button>
+          <div class="nav-dropdown-content">
+            <a href="#branch-info" data-branch-link="marikina">Marikina (Main)</a>
+            <a href="#branch-info" data-branch-link="caloocan">Caloocan</a>
+            <a href="#branch-info" data-branch-link="davao">Davao-Digos</a>
+            <a href="#branch-info" data-branch-link="pampanga">Pampanga</a>
+            <a href="#branch-info" data-branch-link="bicol">Bicol</a>
+            <a href="#branch-info" data-branch-link="marvi-hills">Marvi-Hills</a>
+          </div>
+        </div>
+        <a href="#pastors">Pastors</a>
+        <a href="#events">Events</a>
+        <a href="#downloadable-forms">Downloads</a>
+      </nav>
+    </div>
+
+    <section class="slider" aria-label="Hero Slider">
+      <article class="slide active" style="background-image:url('assets/images/backgrounds/White%20And%20Gold%20Modern%20Online%20Conference%20Instagram%20Post%20(14.8%20x%2010.5%20cm).png');">
+        <div class="container slide-content">
+          <p class="eyebrow">Founded in 1992 at St. Mary</p>
+          <h1>We Love God.<br />We Believe in God.</h1>
+          <p>
+            Lift Jesus Ministries was founded by Senior Pastor Alfredo Dela Cruz and Myrna Dela Cruz.
+          </p>
+          <a class="hero-btn" href="#about">Read More</a>
+        </div>
+      </article>
+
+      <article class="slide" style="background-image:url('assets/images/backgrounds/hero-2.jpg');">
+        <div class="container slide-content">
+          <p class="eyebrow">Main Branch</p>
+          <h1>Marikina Church Center</h1>
+          <p>269 Riverside Drive, Provident Village, Marikina</p>
+          <a class="hero-btn" href="#branches">View Branches</a>
+        </div>
+      </article>
+
+      <article class="slide" style="background-image:url('assets/images/backgrounds/hero-3.jpg');">
+        <div class="container slide-content">
+          <p class="eyebrow">Downloadable Forms</p>
+          <h1>Talks & Sermons</h1>
+          <p>Upload and share PDF files for church teachings and sermon materials.</p>
+          <a class="hero-btn" href="#downloadable-forms">Open Module</a>
+        </div>
+      </article>
+
+      <button class="slide-btn prev" type="button" aria-label="Previous slide">&#10094;</button>
+      <button class="slide-btn next" type="button" aria-label="Next slide">&#10095;</button>
+      <div id="slide-dots" class="slide-dots" aria-label="Slide indicator"></div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container card split">
+        <div>
+          <p class="section-tag">About LJM</p>
+          <h2>Church Profile</h2>
+          <p>
+            Lift Jesus Ministries is a Christ-centered ministry focused on worship, discipleship, and service.
+            It was established in <strong>1992</strong> in <strong>St. Mary</strong> by
+            <strong>Senior Pastor Alfredo Dela Cruz</strong> and <strong>Myrna Dela Cruz</strong>.
+          </p>
+        </div>
+        <div class="stat-grid">
+          <article>
+            <h3>1992</h3>
+            <p>Year Established</p>
+          </article>
+          <article>
+            <h3>6</h3>
+            <p>Total Branches</p>
+          </article>
+          <article>
+            <h3>Main</h3>
+            <p>Marikina Branch</p>
+          </article>
+          <article>
+            <h3>LJM</h3>
+            <p>One Ministry, Many Places</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="branches">
+      <div class="container">
+        <p class="section-tag">Our Locations</p>
+        <h2>Branch Directory</h2>
+        <div class="branch-grid">
+          <article class="branch-card highlight" data-branch-link="marikina">
+            <h3>Main Branch - Marikina</h3>
+            <p>269 Riverside Drive, Provident Village, Marikina</p>
+          </article>
+          <article class="branch-card" data-branch-link="caloocan"><h3>Caloocan</h3></article>
+          <article class="branch-card" data-branch-link="davao"><h3>Davao-Digos</h3></article>
+          <article class="branch-card" data-branch-link="pampanga"><h3>Pampanga</h3></article>
+          <article class="branch-card" data-branch-link="bicol"><h3>Bicol</h3></article>
+          <article class="branch-card" data-branch-link="marvi-hills"><h3>Marvi-Hills</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="branch-info">
+      <div class="container card branch-info-card">
+        <div class="branch-info-head">
+          <p class="section-tag">Branch Module</p>
+          <h2 id="branch-name">Marikina (Main Branch)</h2>
+        </div>
+        <p id="branch-address">269 Riverside Drive, Provident Village, Marikina</p>
+        <p id="branch-history">
+          Lift Jesus Ministries Marikina is the main branch and one of the first ministry centers serving families,
+          youth, and outreach communities.
+        </p>
+        <h3>Branch Leaders</h3>
+        <ul id="branch-leaders" class="program-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="pastors">
+      <div class="container">
+        <p class="section-tag">Leadership</p>
+        <h2>LJM Pastoral Leadership</h2>
+        <h3 class="pastor-group-title">Main Leadership</h3>
+        <div class="pastor-board-grid">
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/ptr_a.jpg" alt="Alfred Dela Cruz" />
+            <h3>ALFRED DELA CRUZ</h3>
+            <p>Senior Pastor</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/ptr_g.jpg" alt="Myrna Dela Cruz" />
+            <h3>MYRNA DELA CRUZ</h3>
+            <p>Pastora / Co-Founder</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/ptr_e.jpg" alt="Grace Nabong" />
+            <h3>GRACE NABONG</h3>
+            <p>Pastora</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/ptra_d.jpg" alt="Senen Sazon" />
+            <h3>SENEN SAZON</h3>
+            <p>Brother Leader</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/associate.jpg" alt="Daynelle Nabong" />
+            <h3>DAYNELLE NABONG</h3>
+            <p>Sister Leader</p>
+          </article>
+        </div>
+
+        <h3 class="pastor-group-title">Branch Pastors</h3>
+        <div class="pastor-board-grid pastor-board-grid-small">
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/associate-caloocan.jpg" alt="Caloocan Branch Pastors" />
+            <h3>CALOOCAN BRANCH</h3>
+            <p>Pastor Elmer and Carol Famisan, Pastora Daylene Macasaet-Gupit</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/associate-bicol.jpg" alt="Bicol Branch Pastor" />
+            <h3>BICOL BRANCH</h3>
+            <p>Pastora Janine</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/associate-davao-digos.jpg" alt="Davao-Digos Branch Pastor" />
+            <h3>DAVAO-DIGOS BRANCH</h3>
+            <p>Pastora Tess Galeos</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/associate-pampanga.jpg" alt="Pampanga Branch Pastors" />
+            <h3>PAMPANGA BRANCH</h3>
+            <p>Pastor Ramoncito "Mon" Dela Cruz and Sister Nelma Dela Cruz</p>
+          </article>
+          <article class="pastor-board-card">
+            <img class="pastor-avatar" src="assets/images/pastors/associate-marvi-hills.jpg" alt="Marvi-Hills Branch Leader" />
+            <h3>MARVI-HILLS BRANCH</h3>
+            <p>Bro Senen Sazon</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section role-section" id="user-mode">
+      <div class="container card role-card">
+        <p class="section-tag">Access Mode</p>
+        <h2>User and Admin View</h2>
+        <div class="role-switch">
+          <button type="button" id="role-user" class="role-btn active">Normal User</button>
+          <button type="button" id="role-admin" class="role-btn">Admin</button>
+        </div>
+        <p id="role-description" class="hint">Normal User: view-only access for Talks and Sermons list.</p>
+      </div>
+    </section>
+
+    <section class="section" id="events">
+      <div class="container">
+        <div class="event-heading">
+          <div>
+            <p class="section-tag">Church Activities</p>
+            <h2>Events & Programs</h2>
+          </div>
+          <nav class="event-nav" aria-label="Event section navigation">
+            <a href="#upcoming-events">Upcoming Events</a>
+            <a href="#weekly-programs">Weekly Programs</a>
+          </nav>
+        </div>
+
+        <div class="event-grid" id="upcoming-events">
+          <article class="event-card">
+            <span class="event-date">Mar 15</span>
+            <h3>Youth Revival Night</h3>
+            <p>Marikina Main Branch</p>
+          </article>
+          <article class="event-card">
+            <span class="event-date">Apr 06</span>
+            <h3>Branch Leaders Summit</h3>
+            <p>Caloocan Branch</p>
+          </article>
+          <article class="event-card">
+            <span class="event-date">May 12</span>
+            <h3>Prayer & Fasting Conference</h3>
+            <p>Davao-Digos Branch</p>
+          </article>
+        </div>
+
+        <ul class="program-list" id="weekly-programs">
+          <li>Sunday Worship Service - 9:00 AM and 04:00 PM</li>
+          <li>Midweek Worship Service - Thursday at 7:00 PM</li>
+          <li>Prayer and Fasting - Friday at 1:00 AM</li>
+          <li>Powerhouse - Friday at 7:00 PM</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="downloadable-forms">
+      <div class="container card">
+        <p class="section-tag">Module</p>
+        <h2>Downloadable Forms - Talks & Sermons</h2>
+        <p class="hint">Admin can add or upload. Normal user can only view the list.</p>
+
+        <form id="pdf-form" class="form-grid">
+          <label>
+            Title
+            <input type="text" id="title" required maxlength="120" placeholder="Example: Sunday Sermon - Faith" />
+          </label>
+
+          <label>
+            Category
+            <select id="category" required>
+              <option value="Talk">Talk</option>
+              <option value="Sermon">Sermon</option>
+            </select>
+          </label>
+
+          <label>
+            Speaker / Notes
+            <input type="text" id="speaker" maxlength="120" placeholder="Example: Ptr. Alfredo Dela Cruz" />
+          </label>
+
+          <label>
+            Date
+            <input type="date" id="date" />
+          </label>
+
+          <label>
+            PDF File
+            <input type="file" id="pdf-file" accept="application/pdf" />
+          </label>
+
+          <label>
+            OR PDF Link
+            <input type="url" id="pdf-link" placeholder="https://.../file.pdf" />
+          </label>
+
+          <div class="actions">
+            <button type="submit">Add PDF</button>
+            <button type="button" id="clear-all" class="secondary">Clear All</button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Speaker / Notes</th>
+                <th>Date</th>
+                <th>File</th>
+                <th id="admin-action-head">Action</th>
+              </tr>
+            </thead>
+            <tbody id="pdf-list"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <strong>Lift Jesus Ministries</strong>
+      <small>Main Branch: 269 Riverside Drive, Provident Village, Marikina</small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
